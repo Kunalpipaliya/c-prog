@@ -1,0 +1,32 @@
+#include<stdio.h>
+#include<conio.h>
+/*while loop task-10
+enter number 333
+3+3+3=9
+*/
+void main()
+{
+	int n,rem,total=0,newn;
+	clrscr();
+
+	printf("enter number : ");
+	scanf("%d",&n);
+	newn=n;
+	while(n!=0){
+		rem=n%10;
+		n=n/10;
+		//printf("%d",rem);
+		total+=rem;
+	}
+
+	printf("\ntotal of digits = %d ",total);
+	printf("\nreversed number of total = %d%d",total%10,total/10);
+	//printf("%d",total/10);
+
+	while(newn>0){
+	printf("\nreversed number = %d",newn%10,newn/10);
+	}
+
+
+	getch();
+}
